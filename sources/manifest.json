@@ -435,5 +435,86 @@
     "warnings": [
       "Grand Total 556 differs from row count 557"
     ]
+  },
+  {
+    "dataset": "mesaje-ro-alert-luna-septembrie2026",
+    "resource_id": "246da09b-1407-42b5-93ca-766866dd762e",
+    "url": "https://data.gov.ro/dataset/66027ce5-2edf-4a0d-81a4-ca28f760011b/resource/246da09b-1407-42b5-93ca-766866dd762e/download/raport-ro-alert-septembrie-26.xls",
+    "last_modified": "2026-10-30T09:55:29.276953",
+    "fetched_at": "2026-12-30T13:15:44Z",
+    "sha256": "829636d4da509edffa47b2bf8cdd33b20186186155eea0c9b8e2c351d7b214b0",
+    "month": "2026-09",
+    "month_source": "dataset title",
+    "shape": "R",
+    "rows": 453,
+    "grand_total": 453,
+    "reports_errors": false,
+    "columns": [
+      "Nr. crt.",
+      "Nume si data alerta",
+      "Tip inregistrare",
+      "Initiator alerta",
+      "Risc principal",
+      "Risc asociat",
+      "Data trimitere",
+      "Status trimitere",
+      "Lista poligoane",
+      "Continut mesaj"
+    ],
+    "warnings": []
+  },
+  {
+    "dataset": "mesaje-ro-alert-luna-octombrie2026",
+    "resource_id": "6d7921a5-2d00-44e2-9570-f156ccd7c83b",
+    "url": "https://data.gov.ro/dataset/efe3beb4-13fa-4219-866e-e3e858d6d0d7/resource/6d7921a5-2d00-44e2-9570-f156ccd7c83b/download/raport-mesaje-ro_alert-octombrie-2026.xls",
+    "last_modified": "2026-12-28T09:47:34.775684",
+    "fetched_at": "2026-12-30T13:15:44Z",
+    "sha256": "0546c17ba61685714d50bd846e2c91bbe6878a212e169ad489dff69d640b7b01",
+    "month": "2026-10",
+    "month_source": "dataset title",
+    "shape": "R",
+    "rows": 419,
+    "grand_total": null,
+    "reports_errors": false,
+    "columns": [
+      "Nr. crt.",
+      "Nume si data alerta",
+      "Tip inregistrare",
+      "Initiator alerta",
+      "Risc principal",
+      "Risc asociat",
+      "Data trimitere",
+      "Status trimitere",
+      "Lista poligoane",
+      "Continut mesaj"
+    ],
+    "warnings": []
+  },
+  {
+    "dataset": "mesaje-ro-alert-luna-noiembrie2026",
+    "resource_id": "2b4e5475-743c-44b1-9587-ade7f55bccc4",
+    "url": "https://data.gov.ro/dataset/ff90ccb9-8fd1-4ece-84e3-8d0387dc17ae/resource/2b4e5475-743c-44b1-9587-ade7f55bccc4/download/raport-ro-alert-noiembrie-2026.xls",
+    "last_modified": "2026-12-28T09:59:49.255641",
+    "fetched_at": "2026-12-30T13:15:44Z",
+    "sha256": "3f89a4b261a11418e287d01138fe6affcea5e905ab01419632d4845e36dabb3c",
+    "month": "2026-11",
+    "month_source": "dataset title",
+    "shape": "R",
+    "rows": 345,
+    "grand_total": 345,
+    "reports_errors": false,
+    "columns": [
+      "Nr. crt.",
+      "Nume si data alerta",
+      "Tip inregistrare",
+      "Initiator alerta",
+      "Risc principal",
+      "Risc asociat",
+      "Data trimitere",
+      "Status trimitere",
+      "Lista poligoane",
+      "Continut mesaj"
+    ],
+    "warnings": []
   }
 ]
